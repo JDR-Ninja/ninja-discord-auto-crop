@@ -1,5 +1,7 @@
 # Ninja Discord Auto Crop
 
+[![VirusTotal: 0/65 for 0.1.0-beta3](https://img.shields.io/badge/VirusTotal-0%2F65%20clean-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/114412be3c12a83a28e50c4c7a41555715227392307fbdc1157784a98350fb95/detection)
+
 Put every person from a Discord call into your OBS scene as their own source.
 
 You capture the Discord window once. The plugin finds each participant's tile in it and gives you
