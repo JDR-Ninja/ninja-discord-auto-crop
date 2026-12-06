@@ -1,0 +1,26 @@
+name: VirusTotal
+run-name: VirusTotal scan of ${{ github.event.release.tag_name }} 🛡️
+on:
+  release:
+    types:
+      - published
+permissions:
+  contents: read
+jobs:
+  virustotal:
+    name: Scan Release Assets 🛡️
+    runs-on: ubuntu-24.04
+    permissions:
+      # Needed to append the analysis links to the release notes.
+      contents: write
+    steps:
+      - name: VirusTotal Scan 🛡️
+        # v5.0.0
+        uses: crazy-max/ghaction-virustotal@936d8c5c00afe97d3d9a1af26d017cfdf26800a2
+        with:
+          vt_api_key: ${{ secrets.VT_API_KEY }}
+          update_release_body: true
+          # The free VirusTotal API allows 4 requests per minute.
+          request_rate: 4
+          files: |
+            \.zip$
