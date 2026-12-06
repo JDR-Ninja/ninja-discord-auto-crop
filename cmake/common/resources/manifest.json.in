@@ -1,0 +1,13 @@
+{
+    "id": "@MACOS_BUNDLEID_ESC@",
+    "name": "@CMAKE_PROJECT_NAME@",
+    "display_name": "@PLUGIN_DISPLAY_NAME_ESC@",
+    "version": "@PLUGIN_VERSION@",
+    "description": "@PLUGIN_DESCRIPTION_ESC@",
+    "urls": {
+        "website": "@PLUGIN_WEBSITE_ESC@",
+        "repository": "@PLUGIN_WEBSITE_ESC@"
+    },
+    "has_banner": false,
+    "has_icon": false
+}
